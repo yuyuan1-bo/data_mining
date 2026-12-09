@@ -1,0 +1,30 @@
+# 引用此数据集
+
+**DOI:** https://doi.org/10.34740/kaggle/dsv/16214289
+
+---
+
+## BibTeX 格式
+
+```bibtex
+@misc{zandi2026roddataset,
+  author       = {Zandi, Abtin and Abbasian, Parsa and Azami, Ariyan and
+                  Nami, Sarvin and Ganjipour, Roza and
+                  {Sabagh Kermani}, Bardia and Farbeh, Hamed},
+  title        = {{ROD-Dataset}: 一个用于实时设备端行人安全的25类城市障碍物检测数据集},
+  year         = {2026},
+  publisher    = {Kaggle},
+  howpublished = {Kaggle 数据集},
+  institution  = {阿米尔卡比尔理工大学},
+  doi          = {10.34740/kaggle/dsv/16214289},
+  url          = {https://doi.org/10.34740/kaggle/dsv/16214289}
+}
+
+APA (第七版) 格式
+Zandi, A., Abbasian, P., Azami, A., Nami, S., Ganjipour, R., Sabbagh Kermani, B., & Farbeh, H. (2026). ROD-Dataset：一个用于实时设备端行人安全的25类城市障碍物检测数据集 [数据集]. Kaggle. https://doi.org/10.34740/kaggle/dsv/16214289
+
+IEEE 格式
+A. Zandi, P. Abbasian, A. Azami, S. Nami, R. Ganjipour, B. Sabbagh Kermani, and H. Farbeh, "ROD-Dataset：一个用于实时设备端行人安全的25类城市障碍物检测数据集," Kaggle, 2026, doi: 10.34740/kaggle/dsv/16214289.
+
+纯文本格式
+Zandi, Abtin; Abbasian, Parsa; Azami, Ariyan; Nami, Sarvin; Ganjipour, Roza; Sabagh Kermani, Bardia; Farbeh, Hamed (2026). ROD-Dataset：一个用于实时设备端行人安全的25类城市障碍物检测数据集. Kaggle. https://doi.org/10.34740/kaggle/dsv/16214289

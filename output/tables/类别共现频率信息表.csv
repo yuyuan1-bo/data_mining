@@ -1,0 +1,46 @@
+﻿class1,class2,count,support
+Building,Car,45,0.0018
+Building,Person,105,0.0043
+Building,Traffic sign,108,0.0044
+Building,Electrical Pole,57,0.0023
+Building,Road,271,0.0111
+Building,Motorcycle,119,0.0049
+Building,Dustbin,10,0.0004
+Building,Tree,292,0.012
+Car,Person,21,0.0009
+Car,Electrical Pole,35,0.0014
+Car,Road,82,0.0034
+Car,Motorcycle,57,0.0023
+Car,Dustbin,3,0.0001
+Car,Tree,87,0.0036
+Car,Pedestrian crosswalk,20,0.0008
+Car,Truck,77,0.0032
+Car,Bus,94,0.0039
+Person,Traffic sign,31,0.0013
+Person,Electrical Pole,45,0.0018
+Person,Road,141,0.0058
+Person,Motorcycle,102,0.0042
+Person,Dustbin,11,0.0005
+Person,Dog,29,0.0012
+Person,Tree,178,0.0073
+Person,Pedestrian crosswalk,40,0.0016
+Traffic sign,Road,114,0.0047
+Traffic sign,Motorcycle,17,0.0007
+Traffic sign,Dustbin,3,0.0001
+Traffic sign,Tree,116,0.0048
+Traffic sign,Pedestrian crosswalk,4,0.0002
+Electrical Pole,Road,70,0.0029
+Electrical Pole,Motorcycle,81,0.0033
+Electrical Pole,Dustbin,14,0.0006
+Electrical Pole,Tree,114,0.0047
+Road,Motorcycle,172,0.0071
+Road,Dustbin,21,0.0009
+Road,Tree,351,0.0144
+Road,Guard rail,7,0.0003
+Road,Pedestrian crosswalk,6,0.0002
+Motorcycle,Dustbin,8,0.0003
+Motorcycle,Tree,196,0.0081
+Dustbin,Tree,28,0.0012
+Tree,Guard rail,28,0.0012
+Guard rail,Pedestrian crosswalk,4,0.0002
+Truck,Bus,14,0.0006

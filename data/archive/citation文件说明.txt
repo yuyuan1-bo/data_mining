@@ -1,0 +1,104 @@
+
+
+### 📄 文件二：`citations.txt`
+
+请复制以下全部内容，保存为 `citations.txt`（与原英文版对应，翻译为中文）：
+
+```text
+[1] Test，“行人数据集，” https://universe.roboflow.com/test-yinss/people-s773n，2024年6月，访问于2025-12-30。
+
+[2] N. Hasan，“楼梯检测项目数据集，” https://universe.roboflow.com/nahid-hasan-ong0f/stair-detection-project，2024年7月，访问于2025-12-30。
+
+[3] Zlata，“树木分类数据集，” https://universe.roboflow.com/zlata-ccrmf/tree-classification-qbhpo，2024年6月，访问于2025-12-30。
+
+[4] Y. Project，“道路使用者检测数据集，” https://universe.roboflow.com/yolo-project-4om8f/road-users-detection-a2kmr，2024年1月，访问于2025-12-30。
+
+[5] Titulacin，“行人检测数据集，” https://universe.roboflow.com/titulacin/person-detection-9a6mk，2022年12月，访问于2025-12-30。
+
+[6] T. tensorflow，“小数据集，” https://universe.roboflow.com/test-tensorflow/minor_dataset-al08q，2024年10月，访问于2025-12-30。
+
+[7] Custom Object Detection，“动态目标检测数据集，” https://universe.roboflow.com/custom-object-detection-9wvfy/dynamic-object-detection-yioue，2023年9月，访问于2025-12-30。
+
+[8] Madhu，“垃圾桶数据集，” https://universe.roboflow.com/madhu-3e26l/bin-koznr，2023年4月，访问于2025-12-30。
+
+[9] datasets，“实验1实验1数据集，” https://universe.roboflow.com/datasets-bcj4x/lab1lab1，2024年3月，访问于2025-12-30。
+
+[10] . 432，“人类数据集，” https://universe.roboflow.com/234-432-om4di/human-3uzai，2023年12月，访问于2025-12-30。
+
+[11] N. Workspace，“树木检测数据集，” https://universe.roboflow.com/new-workspace-bpw4i/tree-detect-xmqaa，2022年2月，访问于2025-12-30。
+
+[12] koki，“人行横道数据集，” https://universe.roboflow.com/koki-jnzs9/crosswalk-yyiit，2024年9月，访问于2025-12-30。
+
+[13] AML，“AML 作业1数据集，” https://universe.roboflow.com/aml-n0koc/aml-homework-1，2023年8月，访问于2025-12-30。
+
+[14] myprojects，“坑洞检测2数据集，” https://universe.roboflow.com/myprojects-gpid1/pothole-detection-2-wdvk0-hk1rk，2024年9月，访问于2025-12-30。
+
+[15] G. Rails，“道路安全AI — 护栏数据集，” https://universe.roboflow.com/guard-rails/road-safety-ai-guard-rails，2024年12月，访问于2025-12-30。
+
+[16] YOLOv5，“自行车训练数据数据集，” https://universe.roboflow.com/yolov5-sbzvs/bicycle-training-data，2022年8月，访问于2025-12-30。
+
+[17] FaisalDataConverter，“Yolo数据集，” https://universe.roboflow.com/faisaldataconverter/yolo-dataset-m1jrw，2022年8月，访问于2025-12-30。
+
+[18] D. Armanta，“自行车检测数据集，” https://universe.roboflow.com/deo-armanta-aedas/bike_detection-0rlsj，2022年7月，访问于2025-12-30。
+
+[19] data，“数据添加数据集，” https://universe.roboflow.com/data-ksqzc/dataadd-bkykc，2024年8月，访问于2025-12-30。
+
+[20] FF，“汽车2数据集，” https://universe.roboflow.com/ff-j3qir/car-2-xdhdl，2022年11月，访问于2025-12-30。
+
+[21] object detection，“目标检测数据集，” https://universe.roboflow.com/object-detection-jlzuw/object-detection-gkkwo，2023年4月，访问于2025-12-30。
+
+[22] YOLOv8，“自行车数据集，” https://universe.roboflow.com/yolov8-druip/bicycle-zrn08，2024年4月，访问于2025-12-30。
+
+[23] sipo，“伊朗车辆数据集，” https://universe.roboflow.com/sipo/iranian-vehicle-cjfc5，2022年8月，访问于2025-12-30。
+
+[24] A. Haikal，“基于Kaggle数据集的小汽车和摩托车检测，” https://universe.roboflow.com/aliff-haikal-ssf6d/car-and-motorcycle-detection-with-kaggle-dataset，2022年6月，访问于2025-12-30。
+
+[25] Bulat，“标志数据集，” https://universe.roboflow.com/bulat-4geza/signs-sqcaz，2023年12月，访问于2025-12-30。
+
+[26] labaml，“长椅检测器数据集，” https://universe.roboflow.com/labaml/bench-detector，2023年8月，访问于2025-12-30。
+
+[27] trongld，“公路护栏检测数据集，” https://universe.roboflow.com/trongld/highway-guardrail-detection-qy8am，2024年11月，访问于2025-12-30。
+
+[28] IIHS，“最新数据集，” https://universe.roboflow.com/iihs/latest-yzedf，2024年3月，访问于2025-12-30。
+
+[29] Road Signs for Lab，“实验1实验1数据集，” https://universe.roboflow.com/road-signs-for-lab/lab1lab1，访问于2025-12-30。
+
+[30] stair，“学校楼梯数据集，” https://universe.roboflow.com/stair/stair-in-school，2023年4月，访问于2025-12-30。
+
+[31] velovole，“自行车检测数据集，” https://universe.roboflow.com/velovole/bicycle-detection-gyumg，2024年11月，访问于2025-12-30。
+
+[32] Ariyan's Workspace，“自行车架数据集，” https://universe.roboflow.com/ariyans-workspace-bwwhm/bike-rack-dataset，2026年5月，访问于2025-12-30。
+
+[33] test，“自行车数据集，” https://universe.roboflow.com/test-lpv43/bike-nx2tl，2024年4月，访问于2025-12-30。
+
+[34] Assistive Devices，“椅子检测数据集，” https://universe.roboflow.com/assistive-devices/chair-detection-y06j5，2024年11月，访问于2025-12-30。
+
+[35] Ariyan's Workspace，“垃圾箱数据集，” https://universe.roboflow.com/ariyans-workspace-bwwhm/dustbin-dataset-jktdg，2026年4月，访问于2025-12-30。
+
+[36] Project，“我的第一个项目（花盆）数据集，” https://universe.roboflow.com/project-spgwf/my-first-project-147wp，2025年4月，访问于2025-12-30。
+
+[37] L. P. Salcedo，“交通锥数据集，” https://universe.roboflow.com/20242ndsem-leah-paula-salcedo-3c/traffic-cones-l8mir，2024年3月，访问于2025-12-30。
+
+[38] yolo，“Yolo卡车数据集，” https://universe.roboflow.com/yolo-d3ogg/yolo-truck-mfz12，2022年12月，访问于2025-12-30。
+
+[39] A. Zandi，“长椅检测器数据集，” https://universe.roboflow.com/abtinzandi/bench-detector-7pbvc，2026年4月，访问于2025-12-30。
+
+[40] A. Zandi，“公交车检测数据集，” https://universe.roboflow.com/abtinzandi/bus-detection-ui3e8，2026年4月，访问于2025-12-30。
+
+[41] A. Zandi，“电箱数据集，” https://universe.roboflow.com/abtinzandi/electrical-box-mkanz，2026年4月，访问于2025-12-30。
+
+[42] A. Zandi，“消防栓数据集，” https://universe.roboflow.com/abtinzandi/fire-hydrant-pglp2，2026年4月，访问于2025-12-30。
+
+[43] A. Zandi，“护栏数据集，” https://universe.roboflow.com/abtinzandi/gaurd-rail-dataset，2026年4月，访问于2025-12-30。
+
+[44] A. Zandi，“井盖数据集，” https://universe.roboflow.com/abtinzandi/manhole-q6kt1，2026年5月，访问于2025-12-30。
+
+[45] A. Zandi，“杆状物检测数据集，” https://universe.roboflow.com/abtinzandi/pole-detection-fuztm，2026年4月，访问于2025-12-30。
+
+[46] A. Zandi，“花盆数据集，” https://universe.roboflow.com/abtinzandi/pots-wyoe1，2026年4月，访问于2025-12-30。
+
+[47] A. Zandi，“楼梯检测数据集，” https://universe.roboflow.com/abtinzandi/stairs-detection-ckh2t，2026年4月，访问于2025-12-30。
+
+[48] A. Zandi，“交通桶数据集，” https://universe.roboflow.com/abtinzandi/traffic-barrel-daset，2026年4月，访问于2025-12-30。
+
+[49] A. Zandi，“交通锥数据集，” https://universe.roboflow.com/abtin-zandi-fsruj/traffic-cone-cg3c7，2026年5月，访问于2025-12-30。
