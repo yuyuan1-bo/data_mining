@@ -1,0 +1,5 @@
+﻿split,n_images,n_empty,n_single_class,n_multi_class,multi_class_ratio,mean_classes,max_classes
+train,19186,83,18396,707,0.0368,1.0767,6
+valid,3511,11,3389,111,0.0316,1.0547,6
+test,1629,5,1580,44,0.027,1.0479,5
+全部,24326,99,23365,862,0.0354,1.0716,6

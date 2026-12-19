@@ -1,0 +1,291 @@
+{
+  "模块": "模块 6：关联规则挖掘",
+  "负责人": "胡雯",
+  "脚本": "scripts/data_association.py",
+  "数据口径": {
+    "事务定义": "一张图像 = 一条事务，事务项 = 该图像标注中出现的障碍物类别",
+    "输入": "output/tables/图像类别透视图.csv（24,326 张图像的 25 类 0/1 矩阵）",
+    "挖掘集": "train（19,186 张图像）",
+    "检验集": "valid（3,511 张）与 test（1,629 张），只做规则支持度/置信度检验，不参与挖掘",
+    "支持度分母": "该 split 的图像总数（空标注图像计入分母）"
+  },
+  "参数": {
+    "MIN_SUPPORT": 0.002,
+    "min_support_count_train": 39,
+    "MAX_ITEMSIZE": 4,
+    "MIN_CONFIDENCE": 0.3,
+    "MIN_LIFT": 1.0,
+    "HOLD_OUT_MIN_COUNT": 5,
+    "CONF_TOLERANCE": 0.15
+  },
+  "事务规模": {
+    "图像总数": 24326,
+    "多类别图像数": 862,
+    "多类别图像占比": 0.0354
+  },
+  "频繁项集": {
+    "总数": 72,
+    "按长度": {
+      "1": 25,
+      "2": 23,
+      "3": 19,
+      "4": 5
+    },
+    "共现项集数_长度大于等于2": 47,
+    "支持度最高项集": [
+      "Road + Tree",
+      "Building + Tree",
+      "Building + Road",
+      "Building + Road + Tree",
+      "Motorcycle + Tree"
+    ]
+  },
+  "关联规则": {
+    "保留规则数": 84,
+    "单前项规则数": 4,
+    "lift最高": 79.9417,
+    "confidence最高": 1.0,
+    "hold_out稳定规则数": 9,
+    "hold_out稳定规则占比": 0.1071
+  },
+  "Top关联规则": [
+    {
+      "rank": 1,
+      "rule": "Electrical Pole + Road -> Motorcycle + Tree",
+      "support": 0.002189,
+      "confidence": 0.7,
+      "lift": 79.9417,
+      "train_count": 42,
+      "valid_confidence": 0.8571,
+      "test_confidence": 0.6667,
+      "stability": "test样本不足;置信度漂移"
+    },
+    {
+      "rank": 2,
+      "rule": "Electrical Pole + Tree -> Road + Motorcycle",
+      "support": 0.002189,
+      "confidence": 0.4286,
+      "lift": 55.9359,
+      "train_count": 42,
+      "valid_confidence": 0.5,
+      "test_confidence": 0.5,
+      "stability": "test样本不足"
+    },
+    {
+      "rank": 3,
+      "rule": "Traffic sign + Tree -> Building + Road",
+      "support": 0.003596,
+      "confidence": 0.6765,
+      "lift": 53.4106,
+      "train_count": 69,
+      "valid_confidence": 0.75,
+      "test_confidence": 0.5,
+      "stability": "test样本不足;置信度漂移"
+    },
+    {
+      "rank": 4,
+      "rule": "Traffic sign + Road -> Building + Tree",
+      "support": 0.003596,
+      "confidence": 0.697,
+      "lift": 51.431,
+      "train_count": 69,
+      "valid_confidence": 0.6,
+      "test_confidence": 0.6,
+      "stability": "test样本不足"
+    },
+    {
+      "rank": 5,
+      "rule": "Building + Traffic sign -> Road + Tree",
+      "support": 0.003596,
+      "confidence": 0.7188,
+      "lift": 45.0652,
+      "train_count": 69,
+      "valid_confidence": 0.75,
+      "test_confidence": 0.75,
+      "stability": "test样本不足"
+    },
+    {
+      "rank": 6,
+      "rule": "Person + Road -> Motorcycle + Tree",
+      "support": 0.002345,
+      "confidence": 0.3571,
+      "lift": 40.7866,
+      "train_count": 45,
+      "valid_confidence": 0.1667,
+      "test_confidence": 0.6667,
+      "stability": "valid样本不足;test样本不足;置信度漂移"
+    },
+    {
+      "rank": 7,
+      "rule": "Electrical Pole + Motorcycle -> Road + Tree",
+      "support": 0.002189,
+      "confidence": 0.6087,
+      "lift": 38.1648,
+      "train_count": 42,
+      "valid_confidence": 0.75,
+      "test_confidence": 0.5,
+      "stability": "test样本不足"
+    },
+    {
+      "rank": 8,
+      "rule": "Road + Motorcycle -> Person + Tree",
+      "support": 0.002345,
+      "confidence": 0.3061,
+      "lift": 36.9388,
+      "train_count": 45,
+      "valid_confidence": 0.125,
+      "test_confidence": 0.2222,
+      "stability": "valid样本不足;test样本不足;置信度漂移"
+    },
+    {
+      "rank": 9,
+      "rule": "Building + Person -> Road + Tree",
+      "support": 0.002815,
+      "confidence": 0.5806,
+      "lift": 36.4061,
+      "train_count": 54,
+      "valid_confidence": 0.5455,
+      "test_confidence": 0.0,
+      "stability": "test样本不足"
+    },
+    {
+      "rank": 10,
+      "rule": "Person + Road -> Building + Tree",
+      "support": 0.002815,
+      "confidence": 0.4286,
+      "lift": 31.6253,
+      "train_count": 54,
+      "valid_confidence": 0.5,
+      "test_confidence": 0.0,
+      "stability": "test样本不足"
+    },
+    {
+      "rank": 11,
+      "rule": "Person + Motorcycle -> Road + Tree",
+      "support": 0.002345,
+      "confidence": 0.5,
+      "lift": 31.3497,
+      "train_count": 45,
+      "valid_confidence": 0.25,
+      "test_confidence": 0.5,
+      "stability": "valid样本不足;test样本不足;置信度漂移"
+    },
+    {
+      "rank": 12,
+      "rule": "Traffic sign + Tree -> Road",
+      "support": 0.004535,
+      "confidence": 0.8529,
+      "lift": 31.0522,
+      "train_count": 87,
+      "valid_confidence": 1.0,
+      "test_confidence": 0.8333,
+      "stability": "稳定"
+    },
+    {
+      "rank": 13,
+      "rule": "Building + Traffic sign -> Road",
+      "support": 0.004222,
+      "confidence": 0.8438,
+      "lift": 30.7176,
+      "train_count": 81,
+      "valid_confidence": 1.0,
+      "test_confidence": 0.75,
+      "stability": "test样本不足;置信度漂移"
+    },
+    {
+      "rank": 14,
+      "rule": "Building + Traffic sign + Tree -> Road",
+      "support": 0.003596,
+      "confidence": 0.8214,
+      "lift": 29.905,
+      "train_count": 69,
+      "valid_confidence": 1.0,
+      "test_confidence": 0.75,
+      "stability": "test样本不足;置信度漂移"
+    },
+    {
+      "rank": 15,
+      "rule": "Building + Tree -> Road",
+      "support": 0.010007,
+      "confidence": 0.7385,
+      "lift": 26.8845,
+      "train_count": 192,
+      "valid_confidence": 0.6818,
+      "test_confidence": 0.8,
+      "stability": "稳定"
+    },
+    {
+      "rank": 16,
+      "rule": "Road -> Building + Tree",
+      "support": 0.010007,
+      "confidence": 0.3643,
+      "lift": 26.8845,
+      "train_count": 192,
+      "valid_confidence": 0.1829,
+      "test_confidence": 0.2222,
+      "stability": "置信度漂移"
+    },
+    {
+      "rank": 17,
+      "rule": "Person + Tree -> Building + Road",
+      "support": 0.002815,
+      "confidence": 0.3396,
+      "lift": 26.8148,
+      "train_count": 54,
+      "valid_confidence": 0.4,
+      "test_confidence": 0.0,
+      "stability": "test样本不足"
+    },
+    {
+      "rank": 18,
+      "rule": "Car + Tree -> Road",
+      "support": 0.002502,
+      "confidence": 0.7273,
+      "lift": 26.4771,
+      "train_count": 48,
+      "valid_confidence": 0.7333,
+      "test_confidence": 0.8333,
+      "stability": "稳定"
+    },
+    {
+      "rank": 19,
+      "rule": "Building + Motorcycle -> Road + Tree",
+      "support": 0.002345,
+      "confidence": 0.4167,
+      "lift": 26.1247,
+      "train_count": 45,
+      "valid_confidence": 0.4444,
+      "test_confidence": 0.5,
+      "stability": "valid样本不足;test样本不足"
+    },
+    {
+      "rank": 20,
+      "rule": "Building + Person -> Road",
+      "support": 0.00344,
+      "confidence": 0.7097,
+      "lift": 25.8366,
+      "train_count": 66,
+      "valid_confidence": 0.7273,
+      "test_confidence": 0.0,
+      "stability": "test样本不足"
+    }
+  ],
+  "产物": {
+    "tables": [
+      "图像事务规模统计表.csv",
+      "类别图像支持度表.csv",
+      "频繁项集表.csv",
+      "关联规则表.csv"
+    ],
+    "figures": [
+      "ROD障碍物数据集各类别图像支持度对比图.png",
+      "ROD障碍物数据集频繁项集支持度分布图.png",
+      "ROD障碍物数据集关联规则支持度-置信度散点图.png",
+      "ROD障碍物数据集关联规则网络图.png"
+    ],
+    "summary": [
+      "关联规则挖掘摘要.json",
+      "关联规则挖掘报告.md"
+    ]
+  }
+}
