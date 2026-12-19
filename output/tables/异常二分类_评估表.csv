@@ -1,0 +1,2 @@
+﻿任务,特征,验证集选中,决策阈值,验证集F1,accuracy,balanced_accuracy,precision,recall,f1,roc_auc
+异常二分类,整图视觉特征PCA200,LR-C0.1,0.7927,0.2706,0.9227,0.6151,0.2128,0.2778,0.241,0.7608
