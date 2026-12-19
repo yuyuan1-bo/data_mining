@@ -302,7 +302,6 @@ def build_image_feature_table(labels_parse_df, images_images_manifest, class_dis
     index_df["image"] = index_df["image_filename"].map(lambda s: Path(s).stem)
     feature_df = index_df.merge(stats, on=["split", "image"], how="left")
 
-    # 与第 11 节 plot_object_count 的断言保持同一口径：manifest 目标数 == 标注行数
     check = feature_df["num_objects"] == feature_df["n_objects_label"].fillna(0).astype(int)
     feature_df = feature_df.drop(columns=["n_objects_label"])
 

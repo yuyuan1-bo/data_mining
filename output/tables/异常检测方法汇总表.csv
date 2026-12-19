@@ -1,0 +1,13 @@
+﻿split,method,n_samples,n_anomaly,anomaly_rate
+train,iqr,19186,1884,0.0982
+train,iforest,19186,960,0.05
+train,dbscan,19186,1529,0.0797
+train,consensus,19186,1169,0.0609
+valid,iqr,3511,348,0.0991
+valid,iforest,3511,167,0.0476
+valid,dbscan,3511,307,0.0874
+valid,consensus,3511,219,0.0624
+test,iqr,1629,112,0.0688
+test,iforest,1629,61,0.0374
+test,dbscan,1629,129,0.0792
+test,consensus,1629,72,0.0442
