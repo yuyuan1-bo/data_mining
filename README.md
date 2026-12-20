@@ -361,7 +361,61 @@ CourseProjectforDataMining/
 | `output/crops_images/` | 64×64 补边裁剪图 | 37,057 张 |
 | `output/cropping_without_padding/` | 原始尺寸裁剪图 | 36,245 张 |
 
-### 6.1 按模块归类的主要产物
+### 6.1 output 目录结构（按模块）
+
+```text
+CourseProjectforDataMining/output/
+├── tables/                                    # 57 项：CSV 结果表 + NPY 特征矩阵
+│   ├── 【模块1 数据收集】图像_标注配对信息表.csv、class_distribution.csv、images_manifest.csv
+│   ├── 【模块2 EDA】图像分辨率信息表.csv、图像标注框信息表.csv、
+│   │        每类图像标注框位置信息表.csv、类别共现频率信息表.csv
+│   ├── 【模块3 清洗预处理】清洗后图像标注框信息表.csv、图像的差分哈希信息表.csv、
+│   │        重复图像信息表.csv、图像类别透视图.csv、图像级特征表.csv、
+│   │        图像级特征表_标准化.csv、图像级特征标准化参数表.csv、
+│   │        类别处理策略表.csv、类别共线分析表.csv、
+│   │        裁剪后图片信息表.csv、裁剪后图片信息表加上hsv和hog特征行.csv、
+│   │        裁剪后无缩略图片信息表.csv、裁剪后无缩略图片信息表加上hsv特征行.csv、
+│   │        hog_features.npy、hsv_features.npy
+│   ├── 【模块4 分类】分类结果汇总表.csv、目标级分类_验证集模型选择表.csv、
+│   │        场景多标签_验证集模型选择表.csv / 特征评估表.csv / 各类别指标表.csv、
+│   │        单标签分类(目标级25类)_特征评估表.csv / 各类别指标表.csv、
+│   │        单标签分类(目标级7类粗分)_特征评估表.csv / 各类别指标表.csv、
+│   │        单标签分类目标级25类视觉分类_特征重要性Top20.csv、
+│   │        单标签分类目标级7类粗分视觉分类_特征重要性Top20.csv、
+│   │        异常二分类_验证集模型选择表.csv / 评估表.csv / 特征权重系数表.csv
+│   ├── 【模块5 聚类】全局HOG聚类算法对比表.csv、全局HSV聚类算法对比表.csv、
+│   │        全局位置聚类算法对比表.csv、Person类内HOG聚类算法对比表.csv、
+│   │        及 4 组(全局HOG/HSV/位置/Person类内HOG) × 3 算法(KMeans/层次/DBSCAN)标签表
+│   ├── 【模块6 关联规则】频繁项集表.csv、关联规则表.csv、
+│   │        图像事务规模统计表.csv、类别图像支持度表.csv
+│   └── 【模块7 异常检测】异常检测结果表.csv、异常检测方法汇总表.csv、IQR特征阈值表.csv
+│
+├── figures/                                   # 70 张：PNG 可视化结果
+│   ├── 【模块2 EDA·约17张】类别规模直方图/箱线图、分辨率分布占比图、图像宽高分布直方图、
+│   │        标注框面积分布直方图、25×25类别共现支持度矩阵、框中心2D热力图、整体划分占比图等
+│   ├── 【模块4 分类】分类结果对比.png、视觉特征macro_F1提升.png、
+│   │        目标级25类/7类混淆矩阵、视觉分类 PCA/ROC/PR 曲线(各2张)、异常二分类_混淆矩阵.png
+│   ├── 【模块5 聚类】全局HOG/HSV/位置、Person类内HOG 各 K值扫描曲线、层次树状图、
+│   │        KMeans/层次/DBSCAN 的 PCA/位置散点图与簇大小分布、算法对比图
+│   ├── 【模块6 关联规则】关联规则网络图.png、支持度-置信度散点图.png、
+│   │        频繁项集支持度分布图.png、各类别图像支持度对比图.png
+│   └── 【模块7 异常检测】IsolationForest异常评分分布.png、PCA二维投影异常分布.png、
+│            各方法异常率分split对比.png、正常与异常图像特征对比.png、阈值-F1变化折线.png
+│
+├── summary/                                   # 5 份：JSON / Markdown 摘要报告
+│   ├── 【模块6 关联规则】关联规则挖掘摘要.json、关联规则挖掘报告.md
+│   └── 【模块7 异常检测】异常检测摘要.json、异常检测报告.md
+│
+├── features/                                  # 2 个：视觉特征缓存（joblib，约 178MB/个）
+│   └── 【模块3/4】box_visual_features.joblib、scene_visual_features.joblib
+│
+├── crops_images/                              # 37,057 张 jpg：64×64 补边裁剪图（模块5 聚类输入）
+└── cropping_without_padding/                  # 36,245 张 jpg：原始尺寸裁剪图（模块5 聚类输入）
+```
+
+> 图中文件按“谁产出归谁”的原则归入对应模块；部分表（如 `图像级特征表.csv`）由模块3产出、供模块4/7读取。裁剪图目录文件数量巨大，仅标注数量与用途，不逐张列出。
+
+### 6.2 按模块归类的主要产物
 
 | 模块 | 表（`output/tables/`） | 图（`output/figures/`） | 摘要（`output/summary/`） |
 | --- | --- | --- | --- |
